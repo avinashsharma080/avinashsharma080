@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avinashsharma8199/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=flat&logo=netlify&logoColor=white)](https://avinashsharma8199.netlify.app)
-[![Email](https://img.shields.io/badge/Email-24292F?style=flat&logo=gmail&logoColor=white)](mailto:avinashsharma8199@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:avinashsharma8199@gmail.com)
 
 </div>
 
@@ -39,12 +39,9 @@ to something that runs reliably in production.
 
 ### 🛠️ Tech stack
 
-**Languages** &nbsp; <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,scala" height="36" alt="Python, JavaScript, TypeScript, C++, Scala" />
-
-**AI / ML** &nbsp; <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" height="36" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" />
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-
-**Backend, data & tools** &nbsp; <img src="https://skillicons.dev/icons?i=nodejs,mongodb,sqlite,react,git,githubactions,linux" height="36" alt="Node.js, MongoDB, SQLite, React, Git, GitHub Actions, Linux" />
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,scala" height="40" alt="Python, JavaScript, TypeScript, C++, Scala" /> |
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" height="40" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" /> <br> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> |
+| **Backend & data** | <img src="https://skillicons.dev/icons?i=nodejs,mongodb,sqlite,react" height="40" alt="Node.js, MongoDB, SQLite, React" /> <br> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,githubactions,linux" height="40" alt="Git, GitHub Actions, Linux" /> <br> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" /> |
